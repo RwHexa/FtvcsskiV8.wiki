@@ -1,1 +1,1 @@
-http:www.ftmanager.de
+http://ftmanager.de
